@@ -1,18 +1,11 @@
-.venv/
-.venv-*/
-__pycache__/
-*.pyc
-.env
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
+
 .DS_Store
 logs/*
 !logs/.gitkeep
-*.egg-info/
-dist/
-build/
-code_struct
+
+# 系统性审查（review/do_review.md）的过程文件：只提交 do_review.md 本身
+review/*
+!review/do_review.md
 
 # 运行时数据目录：内容默认不入库，按需用 ! 白名单放行
 data/*

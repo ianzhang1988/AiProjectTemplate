@@ -9,13 +9,19 @@
 3. 填写 `project_object.md`（目标层）与 `doc/design/`（设计层）。
 4. 代码放入 `src/`（语言不限），测试放入 `tests/`。
 
+文件内的 `<尖括号>` 占位与 `<!-- TODO -->` 注释即待填项，随填随删。
+
 ## 目录说明
 
 ```
 ├── project_object.md   # 项目目标与核心概念（目标层，先填这个）
 ├── AGENTS.md           # 给 coding agent 的工作约定
+├── need_improve.md     # 改进任务清单（驱动迭代）
+├── finished_improvement.md  # 已完成改进归档
+├── review/             # 系统性代码审查
+│   └── do_review.md    #   流程文档（入库，含"过程文件不提交"约定）；执行审查可选，但目录与 .gitignore 白名单请保留
 ├── doc/                # 设计文档与测试原则
-│   ├── design/         #   设计文档（00-index.md 为路由表）
+│   ├── design/         #   设计文档（层次与各篇分工见 doc/design/README.md）
 │   └── testing-guidelines.md
 ├── investigation/      # 线上问题调查：runbook + 案例
 ├── src/                # 代码（空，待填）
@@ -27,7 +33,8 @@
 
 ## 架构
 
-<!-- TODO: 用 mermaid 画架构简图，参考：在线流程 / 离线流程 / 数据层 -->
+<!-- TODO: 对外速览的 mermaid 简图（数据/控制如何流动），一句话能讲清即可。
+     内部细节（组成部分、关键链路）放 doc/design/01-birdseye.md，两处不要重复维护。 -->
 
 ## 当前实现要点
 

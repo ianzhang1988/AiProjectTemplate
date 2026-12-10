@@ -4,20 +4,19 @@
 
 ## 设计文档
 
-设计细节以 `doc/design/` 为准（project_object.md 是目标层）。
+设计细节以 `doc/design/` 为准（层次关系：project_object.md 目标层 / overview.md 语义锚点 / 01-birdseye.md 一屏图景，详见 doc/design/README.md）。
 查询动线：先 `doc/design/00-index.md` 路由表定位到「篇名#节号」，只取该节阅读；
-首次接触或跨领域任务先读 birdseye/overview 篇。禁止整篇通读除非任务需要。
+首次接触或跨领域任务先读 `doc/design/01-birdseye.md`（未填写则跳过），建立概念框架读 `doc/design/overview.md`。禁止整篇通读除非任务需要。
 改代码动了设计契约时，同步更新对应节，并自查路由表仍指向正确章节。
 
 ## 测试
 
-写/改测试前必读原则 doc/testing-guidelines.md。
+写/改测试前必读 doc/testing-guidelines.md。
+运行命令、预期耗时与超时约定以该文档 §4.1 为唯一事实源，不在此重复登记。
 
-```bash
-# TODO: 填入实际测试命令
-```
+## 系统性审查（可选）
 
-<!-- TODO: 预期耗时与超时设置（避免 agent 误判超时被杀） -->
+完整代码审查流程见 `review/do_review.md`（生成的大量过程文件**不要提交**）。
 
 ## 实际运行调查
 
