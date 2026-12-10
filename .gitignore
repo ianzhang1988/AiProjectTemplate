@@ -1,0 +1,19 @@
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+logs/*
+!logs/.gitkeep
+*.egg-info/
+dist/
+build/
+code_struct
+
+# 运行时数据目录：内容默认不入库，按需用 ! 白名单放行
+data/*
+!data/.gitkeep
