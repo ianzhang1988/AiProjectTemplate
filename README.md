@@ -4,10 +4,14 @@
 
 **使用方法**：
 
-1. 复制本目录为新项目根目录。
-2. 全局替换项目名（目录名、本文件、AGENTS.md、project_object.md）。
-3. 填写 `project_object.md`（目标层）与 `doc/design/`（设计层）。
-4. 代码放入 `src/`（语言不限），测试放入 `tests/`。
+```bash
+scripts/init_project.sh <项目名>   # 在当前目录生成 ./<项目名>/（已替换项目名、已删 .git 与本脚本）
+```
+
+（也可手动复制本目录并自行替换项目名。）
+
+1. 填写 `project_object.md`（目标层）与 `doc/design/`（设计层，各篇分工见 doc/design/README.md）。
+2. 代码放入 `src/`（语言不限），测试放入 `tests/`。
 
 文件内的 `<尖括号>` 占位与 `<!-- TODO -->` 注释即待填项，随填随删。
 
